@@ -663,6 +663,24 @@ button {
     transform: scale(1.04);
 }
 
+.project-image-contain {
+    background: #ffffff;
+}
+
+.project-image-contain img {
+    object-fit: contain;
+    padding: 8px;
+}
+
+.project-image-drip img {
+    width: 128%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    object-position: left center;
+    transform-origin: left center;
+}
+
 .project-number {
     position: absolute;
     left: 20px;
@@ -739,6 +757,13 @@ button {
 .project-link:hover {
     color: var(--accent);
     border-color: var(--accent);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
 }
 
 /* =========================
