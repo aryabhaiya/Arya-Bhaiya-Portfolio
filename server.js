@@ -27,6 +27,9 @@ app.use('/assets', express.static(path.join(__dirname, 'public', 'assets'), stat
 app.use(express.static(__dirname, staticOptions));
 
 app.get('*', (req, res) => {
+  if (path.extname(req.path)) {
+    return res.status(404).end();
+  }
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
